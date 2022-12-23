@@ -17,3 +17,16 @@ def pixalate_image(image, scale_percent = 40):
 
   return low_res_image
 ```
+# Neuronale Netze
+## Einfaches tiefes Netz
+import tensorflow.keras as keras
+from tensorflow.keras.layers import Dense
+
+model = keras.Sequential()
+model.add(Dense(units=400, input_dim=1, activation='relu'))
+model.add(Dense(units=400, activation='relu'))
+model.add(Dense(units=400, activation='relu'))
+model.add(Dense(units=1, activation='relu'))
+```
+
+```
