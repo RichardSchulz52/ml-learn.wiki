@@ -19,6 +19,7 @@ def pixalate_image(image, scale_percent = 40):
 ```
 # Neuronale Netze
 ## Einfaches tiefes Netz
+```
 import tensorflow.keras as keras
 from tensorflow.keras.layers import Dense
 
@@ -27,6 +28,4 @@ model.add(Dense(units=400, input_dim=1, activation='relu'))
 model.add(Dense(units=400, activation='relu'))
 model.add(Dense(units=400, activation='relu'))
 model.add(Dense(units=1, activation='relu'))
-```
-
 ```
