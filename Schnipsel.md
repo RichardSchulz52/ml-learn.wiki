@@ -1,3 +1,11 @@
+# Datensatz aufräumen
+## Spalten entfernen mit nur einem Wert
+```
+unique_count = df.nunique() == 1
+# set null where more than one value is present and sort them out
+cols_with_one_value = unique_count.where(lambda b : b == True).dropna().index.tolist()
+df = df.drop(columns=cols_with_one_value)
+```
 # Bilder
 ## Verpixeln
 ```
