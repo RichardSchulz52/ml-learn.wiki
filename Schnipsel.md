@@ -6,6 +6,10 @@ unique_count = df.nunique() == 1
 cols_with_one_value = unique_count.where(lambda b : b == True).dropna().index.tolist()
 df = df.drop(columns=cols_with_one_value)
 ```
+## Spalten mit Nulls
+```
+train_df.isnull().any().where(lambda b : b == True).dropna().index.tolist()
+```
 # Bilder
 ## Verpixeln
 ```
