@@ -8,7 +8,7 @@ df = df.drop(columns=cols_with_one_value)
 ```
 ## Spalten mit Nulls
 ```
-train_df.isnull().any().where(lambda b : b == True).dropna().index.tolist()
+df.isnull().any().where(lambda b : b == True).dropna().index.tolist()
 ```
 # Bilder
 ## Verpixeln
